@@ -1,5 +1,4 @@
 # Environment Variables
-.env
 .env.local
 .env.development
 .env.test
@@ -13,8 +12,7 @@
 *.dylib
 server
 server.exe
-main
-main.exe
+# Note: Only ignore binary files, not source files like main.go
 
 # Go specific
 # Binaries for programs and plugins
@@ -67,7 +65,6 @@ yarn-error.log*
 frontend/build/
 frontend/dist/
 frontend/node_modules/
-frontend/.env
 frontend/.env.local
 frontend/.env.development
 frontend/.env.test
